@@ -9,7 +9,12 @@ from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 SNAPSHOT = Path(__file__).resolve().parents[1] / "citations.json"
-WORKS = {"ciallo": "W7225784688", "sure": "W7225637135", "xworld": "W7225205333"}
+WORKS = {
+    "ciallo": "W7225784688",
+    "sure": "W7225637135",
+    "xworld": "W7225205333",
+    "edgewam": "https://doi.org/10.48550/arXiv.2612.08581",
+}
 SLIM_TITLE = "Scalable Feature Matching via State Space Modeling and Sparse Correlation"
 
 
