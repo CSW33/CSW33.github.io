@@ -14,6 +14,7 @@ WORKS = {
     "sure": "W7225637135",
     "xworld": "W7225205333",
     "edgewam": "https://doi.org/10.48550/arXiv.2612.08581",
+    "pal": "https://doi.org/10.48550/arXiv.2612.30389",
 }
 SLIM_TITLE = "Scalable Feature Matching via State Space Modeling and Sparse Correlation"
 
