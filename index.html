@@ -46,6 +46,39 @@
             <div class="paper-links" data-citation="ciallo"><a href="https://arxiv.org/pdf/2611.13732v1">Paper ↗</a></div>
           </div>
         </article>
+        <article class="publication" id="forecast">
+          <a class="paper-figure" href="assets/forecast-attention.png" aria-label="View Forecast effective attention maps">
+            <img src="assets/forecast-attention.png" alt="Effective attention maps from Forecast" loading="lazy" width="909" height="747">
+            <span>Forecast <span>Effective attention ↗</span></span>
+          </a>
+          <div class="paper-info">
+            <div class="venue">arXiv 2026</div>
+            <h3><a href="https://arxiv.org/abs/2612.46228">Forecast: Today's Query Is Tomorrow's Key</a></h3>
+            <p class="authors"><strong>Choo Sin Wai</strong>, Dake Zhong, Jingye Zhang, Zirong Ding, Kangjie Chen, Dongbin Zhang, Zhifang Liu, Yu Zhang, Boyang Wang<sup>†</sup>, Haoqian Wang<sup>†</sup></p>
+            <p class="paper-summary">Forecast is a recurrent language model that reuses each query as the next step's write key. This lets the model update its fixed-size memory using the error in its previous prediction.</p>
+            <div class="paper-links" data-citation="forecast">
+              <a href="https://arxiv.org/pdf/2612.46228">Paper ↗</a>
+              <a href="https://github.com/CSW33/Forecast">Code ↗</a>
+              <a href="https://huggingface.co/CSW33/Forecast-1.3B-100BFineWeb">Model Checkpoint ↗</a>
+            </div>
+          </div>
+        </article>
+        <article class="publication" id="pal">
+          <a class="paper-figure" href="assets/pal-overview.png" aria-label="View the PAL method overview">
+            <img src="assets/pal-overview.png" alt="PAL profiles row activity, adapts selected rows, and locks their weights after training" loading="lazy" width="2000" height="937">
+            <span>PAL <span>Overview ↗</span></span>
+          </a>
+          <div class="paper-info">
+            <div class="venue">arXiv 2026</div>
+            <h3><a href="https://arxiv.org/abs/2612.30389">Profile, Adapt, Lock: Row-Sparse Fine-Tuning for Continual and Test-Time Adaptation</a></h3>
+            <p class="authors"><strong>Choo Sin Wai</strong>, Dake Zhong, Jingye Zhang, Zirong Ding, Kangjie Chen, Dongbin Zhang, Zhifang Liu, Boyang Wang<sup>†</sup>, Haoqian Wang<sup>†</sup></p>
+            <p class="paper-summary">PAL fine-tunes only the rows of feed-forward layers that respond strongly to a new task and weakly to prior skills. It then locks those weights to preserve what the model learned while keeping the rows active during inference.</p>
+            <div class="paper-links" data-citation="pal">
+              <a href="https://arxiv.org/pdf/2612.30389">Paper ↗</a>
+              <a href="https://github.com/CSW33/PAL">Code ↗</a>
+            </div>
+          </div>
+        </article>
         <article class="publication">
           <a class="paper-figure" href="assets/sure-overview.png" aria-label="View the SURE overview">
             <img src="assets/sure-overview.png" alt="SURE combines probabilistic action decoding and Soft-DTW alignment to model spatial and temporal uncertainty" loading="lazy">
@@ -72,22 +105,6 @@
             <p class="paper-summary">A compact video backbone and a one-step action decoder for bimanual manipulation. On a Jetson Orin NX, EdgeWAM predicts a 32-action chunk in 122 ms on average using 6.0 GB of memory.</p>
             <p class="paper-summary"><strong>My contribution.</strong> I offered technical suggestions during the project.</p>
             <div class="paper-links" data-citation="edgewam"><a href="https://arxiv.org/pdf/2612.08581v2">Paper ↗</a></div>
-          </div>
-        </article>
-        <article class="publication" id="pal">
-          <a class="paper-figure" href="assets/pal-overview.png" aria-label="View the PAL method overview">
-            <img src="assets/pal-overview.png" alt="PAL profiles row activity, adapts selected rows, and locks their weights after training" loading="lazy" width="2000" height="937">
-            <span>PAL <span>Overview ↗</span></span>
-          </a>
-          <div class="paper-info">
-            <div class="venue">arXiv 2026</div>
-            <h3><a href="https://arxiv.org/abs/2612.30389">Profile, Adapt, Lock: Row-Sparse Fine-Tuning for Continual and Test-Time Adaptation</a></h3>
-            <p class="authors"><strong>Choo Sin Wai</strong>, Dake Zhong, Jingye Zhang, Zirong Ding, Kangjie Chen, Dongbin Zhang, Zhifang Liu, Boyang Wang<sup>†</sup>, Haoqian Wang<sup>†</sup></p>
-            <p class="paper-summary">PAL fine-tunes only the rows of feed-forward layers that respond strongly to a new task and weakly to prior skills. It then locks those weights to preserve what the model learned while keeping the rows active during inference.</p>
-            <div class="paper-links" data-citation="pal">
-              <a href="https://arxiv.org/pdf/2612.30389">Paper ↗</a>
-              <a href="https://github.com/CSW33/PAL">Code ↗</a>
-            </div>
           </div>
         </article>
         <p class="author-note"><sup>*</sup> Equal contribution. <sup>†</sup> Corresponding author.</p>
